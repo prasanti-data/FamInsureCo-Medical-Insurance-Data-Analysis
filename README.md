@@ -48,7 +48,8 @@ This analysis explores patterns in medical insurance charges and identifies the 
 ---
 
 ## 📂 Repository Contents
-- `data/` – Insurance dataset used for analysis  
+- `data/` – Insurance dataset used for analysis
+-  project summary
 - `analysis/` – Excel files with descriptive statistics and regression modeling  
 - `presentation/` – PowerPoint slides summarizing key insights  
 
